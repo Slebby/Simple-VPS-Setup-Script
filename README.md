@@ -1,5 +1,9 @@
 # Simple-VPS-Setup-Script
-This script generate from ChatGPT mainly for myself when I have to setup a new VPS or non-desktop environment linux. Works only Debian/Ubuntu based distro
+This script generated from ChatGPT mainly for myself when I have to setup a new VPS or non-desktop environment linux.
+
+***Works only Debian/Ubuntu based distro.***
+
+---
 
 The script will:
 1. Create a new Linux user.
@@ -12,3 +16,14 @@ The script will:
 8. Disable SSH password authentication.
 9. Enforce public-key authentication for SSH.
 10. Validate the SSH configuration before applying it.
+
+---
+
+**Make sure to have ssh key ready and put them in the file of the VPS or linux server.**
+
+to run the script: 
+
+```
+chmod +x server-setup.sh
+./server-setup.sh <username> /path/to/pulic-key.pub
+```
