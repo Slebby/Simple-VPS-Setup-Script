@@ -1,2 +1,14 @@
 # Simple-VPS-Setup-Script
-Create and configure stuff for new VPS (Add and Configure User with password, Install and Configure Docker, add SSH public key, configure SSH file)
+This script generate from ChatGPT mainly for myself when I have to setup a new VPS.
+
+The script will:
+1. Create a new Linux user.
+2. Add the user to the sudo group.
+3. Install Docker Engine using Docker's official APT repository.
+4. Install Docker Compose (plugin).
+5. Add the new user to the docker group.
+6. Configure the user's SSH public key.
+7. Disable SSH login for root.
+8. Disable SSH password authentication.
+9. Enforce public-key authentication for SSH.
+10. Validate the SSH configuration before applying it.
