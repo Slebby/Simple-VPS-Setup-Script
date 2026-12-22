@@ -1,5 +1,5 @@
 # Simple-VPS-Setup-Script
-This script generate from ChatGPT mainly for myself when I have to setup a new VPS.
+This script generate from ChatGPT mainly for myself when I have to setup a new VPS or non-desktop environment linux. Works only Debian/Ubuntu based distro
 
 The script will:
 1. Create a new Linux user.
