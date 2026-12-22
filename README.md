@@ -1,7 +1,7 @@
 # Simple-VPS-Setup-Script
 This script generated from ChatGPT mainly for myself when I have to setup a new VPS or non-desktop environment linux.
 
-***Works only Debian/Ubuntu based distro.***
+***Works only Debian/Ubuntu based distro with root only.***
 
 ---
 
@@ -25,6 +25,8 @@ to run the script:
 
 ```
 wget https://raw.githubusercontent.com/Slebby/Simple-VPS-Setup-Script/refs/heads/main/server-setup.sh
+
 chmod +x server-setup.sh
+
 ./server-setup.sh <username> /path/to/pulic-key.pub
 ```
