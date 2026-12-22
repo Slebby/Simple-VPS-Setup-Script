@@ -24,6 +24,7 @@ The script will:
 to run the script: 
 
 ```
+wget https://raw.githubusercontent.com/Slebby/Simple-VPS-Setup-Script/refs/heads/main/server-setup.sh
 chmod +x server-setup.sh
 ./server-setup.sh <username> /path/to/pulic-key.pub
 ```
